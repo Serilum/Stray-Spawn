@@ -1,7 +1,7 @@
 package com.serilum.strayspawn;
 
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import com.serilum.strayspawn.config.ConfigHandler;
 import com.serilum.strayspawn.util.Reference;
 import net.minecraft.world.entity.EntityTypes;

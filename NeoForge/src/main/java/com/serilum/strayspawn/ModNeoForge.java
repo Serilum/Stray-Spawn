@@ -1,7 +1,7 @@
 package com.serilum.strayspawn;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.strayspawn.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.strayspawn.util.Reference;
 import net.neoforged.bus.api.IEventBus;
